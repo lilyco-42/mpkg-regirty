@@ -221,6 +221,18 @@ WebSocket 5.x 协议要点（自己写客户端时）：
 - 自动创建 v4l2loopback / PhoneAudio sink / loopback
 - 自动搬运 scrcpy 音频流
 
+### 开 / 关（重要）
+
+因为守护脚本会自动重启 scrcpy，直接 `kill scrcpy` 是关不掉的。用开关脚本 [`phone-mirror-ctl.sh`](./phone-mirror-ctl.sh)：
+
+```bash
+phone-mirror-ctl.sh stop     # 关闭：建 stop 标记 + kill scrcpy，守护脚本不再重启
+phone-mirror-ctl.sh start    # 开启：删标记 + 拉起守护脚本
+phone-mirror-ctl.sh status   # 查看状态
+```
+
+原理：守护脚本每轮检查 `~/.local/state/phone-mirror.stop`，存在就暂停，不启动 scrcpy。
+
 开机自启（KDE）：`~/.config/autostart/phone-mirror.desktop`
 
 ```ini
