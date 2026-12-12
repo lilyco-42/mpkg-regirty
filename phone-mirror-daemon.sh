@@ -5,6 +5,7 @@ DEV=/dev/video9
 IP=192.168.10.127
 ADB_TARGET=$IP:5555
 LOG="$HOME/.local/state/phone-mirror.log"
+STOP_FILE="$HOME/.local/state/phone-mirror.stop"
 
 mkdir -p "$(dirname "$LOG")"
 echo "[$(date)] daemon started" >> "$LOG"
@@ -20,6 +21,12 @@ if ! pgrep -f 'phone-audio-router.sh' >/dev/null 2>&1; then
   setsid /home/lilyco/.local/bin/phone-audio-router.sh >/dev/null 2>&1 < /dev/null &
 fi
 
+# If stop file already exists at startup, kill any running scrcpy and wait
+if [ -e "$STOP_FILE" ]; then
+  pkill -f "scrcpy -s $ADB_TARGET" 2>/dev/null
+  echo "[$(date)] stop file present, not starting scrcpy" >> "$LOG"
+fi
+
 # Mirror PhoneAudio.monitor to the THI headset so you can hear phone sound locally
 if ! pactl list short modules 2>/dev/null | grep -q 'module-loopback.*source=PhoneAudio.monitor'; then
   HEADSET=$(pactl list short sinks 2>/dev/null | awk '/THI_Headphone/{print $2; exit}')
@@ -30,6 +37,12 @@ if ! pactl list short modules 2>/dev/null | grep -q 'module-loopback.*source=Pho
 fi
 
 while true; do
+  # STOP SWITCH: if the stop file exists, do NOT (re)start scrcpy.
+  if [ -e "$STOP_FILE" ]; then
+    sleep 2
+    continue
+  fi
+
   # 1. v4l2loopback device (no exclusive_caps: allow scrcpy writer + OBS reader)
   if [ ! -e "$DEV" ]; then
     sudo modprobe v4l2loopback devices=1 video_nr=9 card_label=PhoneMirror 2>/dev/null
