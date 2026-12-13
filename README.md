@@ -276,6 +276,14 @@ pactl list short source-outputs | grep PhoneAudio
 
 ---
 
+## 其他条目
+
+- **[tg-search/](tg-search/)** — TG 镜像全文搜索选型：24 个方案在 ARM 板子上的实测对比
+  （Tantivy vs Turso，中文召回 100% 的配置陷阱）。
+  独立仓库：https://github.com/lilyco-42/tg-search-research
+
+---
+
 ## License
 
 MIT
