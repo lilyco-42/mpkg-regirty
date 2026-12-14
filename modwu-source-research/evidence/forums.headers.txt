@@ -1,0 +1,71 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 302 
+date: Mon, 14 Dec 2026 16:07:04 GMT
+content-type: text/html; charset=UTF-8
+location: https://www.modwu.com/wp-login.php?redirect_to=https%3A%2F%2Fwww.modwu.com%2Fforums
+cache-control: private, no-store, no-cache, must-revalidate
+expires: Wed, 11 Jan 1984 05:00:00 GMT
+pragma: no-cache
+server: cloudflare
+set-cookie: PHPSESSID=qq7vs0n31fs6dkbgm6jn2dla60; path=/
+strict-transport-security: max-age=31536000
+x-redirect-by: Zibll Child Access Control
+cf-cache-status: DYNAMIC
+speculation-rules: "/cdn-cgi/speculation"
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=eAQnIHVzxPXPACVLJynUP2KGEm3LRAucoK8yKLDyVAElztW1NisEXajdATIYI0%2FF%2BpczKvl3X1tPcrnDTMApqbeb82qDnZ6%2BH9T%2FbCd1N1kdwQGsVEWQHyHiBcYN6DEw"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-methods: GET,HEAD,POST,OPTIONS
+access-control-allow-origin: *
+content-security-policy: upgrade-insecure-requests;connect-src *
+cf-ray: a69e7598edbc1099-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 302 
+date: Mon, 14 Dec 2026 16:07:05 GMT
+content-type: text/html; charset=UTF-8
+location: https://www.modwu.com/user-sign-4?tab=signin&redirect_to=https%3A%2F%2Fwww.modwu.com%2Fforums
+cache-control: no-cache, must-revalidate, max-age=0, no-store, private
+content-security-policy: frame-ancestors 'self';
+content-security-policy: upgrade-insecure-requests;connect-src *
+expires: Wed, 11 Jan 1984 05:00:00 GMT
+pragma: no-cache
+referrer-policy: strict-origin-when-cross-origin
+server: cloudflare
+set-cookie: PHPSESSID=0vpeqrejqk22ce248ndpf1h4ts; path=/
+set-cookie: wordpress_test_cookie=WP%20Cookie%20check; path=/; secure; HttpOnly
+strict-transport-security: max-age=31536000
+x-frame-options: SAMEORIGIN
+x-redirect-by: WordPress
+cf-cache-status: DYNAMIC
+speculation-rules: "/cdn-cgi/speculation"
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=BzjU5fxRJzkjs3IWUdq4aYbiXlHBoSmpjpfeHGQngndU5V8MF2ROK3HtUXv58%2BuJaNuv29%2FpD4EuEQ4UTmcMc0%2BamJDVSVMoRCZJSOexnG92nb73SKWn3jnYmOIGl9Ln"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-methods: GET,HEAD,POST,OPTIONS
+access-control-allow-origin: *
+cf-ray: a69e75a04d151099-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Mon, 14 Dec 2026 16:07:06 GMT
+content-type: text/html; charset=UTF-8
+cache-control: private, no-store, no-cache, must-revalidate
+expires: Wed, 11 Jan 1984 05:00:00 GMT
+link: <https://www.modwu.com/wp-json/>; rel="https://api.w.org/"
+link: <https://www.modwu.com/wp-json/wp/v2/pages/1092>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://www.modwu.com/?p=1092>; rel=shortlink
+pragma: no-cache
+server: cloudflare
+set-cookie: PHPSESSID=eqn4fcvbeue2s63rdpar9a70bu; path=/
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding
+cf-cache-status: DYNAMIC
+speculation-rules: "/cdn-cgi/speculation"
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sEQldJOoIPQixOZFjsjM2wUYukX%2BUNeUbv6LN72E2xUjsrd4N4w3dPVZw0CndweqEL1OR%2BC1N%2FOJ%2BVCNjFhSmPRMVpGhRObjt%2BBJk3DO6zHq91BZOx39qiZfzDIFzFo7"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-methods: GET,HEAD,POST,OPTIONS
+access-control-allow-origin: *
+content-security-policy: upgrade-insecure-requests;connect-src *
+cf-ray: a69e75a4da231099-HKG
+alt-svc: h3=":443"; ma=86400
+
